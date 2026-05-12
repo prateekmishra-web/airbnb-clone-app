@@ -1,0 +1,16 @@
+<%- include("../partials/head") %>
+  </head>
+  <body>
+    <%- include("../partials/header") %>
+    <main> <a href="/host/add-home">My Favourites</a><div>
+      <%= favouriteHomes.forEach(home =>{
+        
+      })%>
+    </div>
+    <form action="/favourites/delete/<%= home.id%>" method="POST"><button type="submit">Remove from favourite</button></form>
+     
+    <p>Here are your favourites bookings</p>
+    </main>
+  
+  </body>
+</html>

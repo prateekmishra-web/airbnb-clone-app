@@ -1,0 +1,30 @@
+<%- include("../partials/head") %>
+  </head>
+  <body>
+   <%- include("../partials/header") %>
+    <main>
+      <h1>Login with your info</h1>
+      <form action="/auth/login" method="POST">
+
+
+        <input
+          type="text"
+          placeholder="Email/Username"
+          name="username" required
+        
+        />
+        <input
+          type="password"
+          placeholder="Enter your password"
+          name="password"
+          required
+          
+        />
+        
+        <input type="Submit" value="Sign In" />
+        
+      </form>
+      
+    </main>
+  </body>
+</html>

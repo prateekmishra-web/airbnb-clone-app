@@ -1,0 +1,11 @@
+<%- include("../partials/head") %>
+  </head>
+  <body>
+    <%- include("../partials/header") %>
+    <main><a href="/host/add-home">Airbnb Home-List</a>
+    <p>Here are your registered Homes</p>
+    </main>
+    <a href = "/homes/<%= home.id %>">Details</a>
+<%- include(`../partials/favourite`, {home:home}) %>
+  </body>
+</html>

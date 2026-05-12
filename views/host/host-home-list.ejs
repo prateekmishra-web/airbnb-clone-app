@@ -1,0 +1,14 @@
+<%- include("../partials/head") %>
+  </head>
+  <body>
+    <%- include("../partials/header") %>
+    <main><a href="/host/add-home">My Host Home List </a><div>
+      <img src="<%= home.photoUrl %>" />
+    </div>
+    <p>Hey! Host here are your host home list</p>
+    </main>
+    <a href ="/host/edit-home/<%= home.id %>?editing=true" >Edit</a>
+    <form action="/host/delete-home/<%= home.id%>" method ="POST"> <button type="submit">Delete</button></form>
+   
+  </body>
+</html>

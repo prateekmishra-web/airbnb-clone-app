@@ -1,0 +1,50 @@
+<%- include("../partials/head") %>
+  </head>
+  <body>
+   <%- include("../partials/header") %>
+    <main>
+      <form action="/host/<%= editing? `edit-home` : `add-home` %>" method="POST">
+<input type="hidden" name="id" value="<%= editing ? home.id : `` %>" />
+
+        <input
+          type="text"
+          placeholder="Enter the name of your house"
+          name="houseName"
+          value = "<%= editing? home.houseName : `` %>"
+        />
+        <input
+          type="text"
+          placeholder="Room per night price"
+          name="price"
+          value="<%= editing? home.price : ``%>"
+        />
+        <input
+          type="text"
+          placeholder="Current Location"
+          name="location"
+          value="<%= editing? home.location : ``%>"
+        />
+        <input
+          type="text"
+          placeholder="Overall Rating"
+          name="rating"
+          value="<%= editing? home.rating : ``%>"
+        />
+        <input
+          type="text"
+          placeholder="Enter Room Photo URL"
+          name="photoUrl"
+          value="<%= editing ? home.photoUrl : ``%>"
+        /><textarea
+          
+          placeholder="Describe your home"
+          name="description"
+          
+        ><%= editing ? home.description : ``%></textarea>
+        <input type="Submit" value="<%= editing ? `Update Home` : `Add Home` %>" />
+        
+      </form>
+      <h1><%= editing? "Edit": "Register" %>your home here</h1>
+    </main>
+  </body>
+</html>

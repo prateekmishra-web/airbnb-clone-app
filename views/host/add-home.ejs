@@ -1,0 +1,36 @@
+<%- include("../partials/head") %>
+  </head>
+  <body>
+   <%- include("../partials/header") %>
+    <main>
+      <form action="/host/add-home" method="POST">
+        <input
+          type="text"
+          placeholder="Enter the name of your house"
+          name="houseName"
+        />
+        <input
+          type="text"
+          placeholder="Room per night price"
+          name="price"
+        />
+        <input
+          type="text"
+          placeholder="Current Location"
+          name="location"
+        />
+        <input
+          type="text"
+          placeholder="Overall Rating"
+          name="rating"
+        />
+        <input
+          type="text"
+          placeholder="Enter Room Photo URL"
+          name="photoUrl"
+        />
+        <input type="Submit" value="Submit" />
+      </form>
+    </main>
+  </body>
+</html>
